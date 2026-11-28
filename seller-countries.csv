@@ -1,0 +1,91 @@
+seller_country,provider,status,source_url,checked_on
+Serbia,AgentaOS,Yes,https://docs.agentaos.ai/mor/supported-countries,2026-11-28
+Serbia,Stripe Managed Payments,Not listed,https://docs.stripe.com/payments/managed-payments/eligibility,2026-11-28
+Serbia,Paddle,Yes,https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle,2026-11-28
+Serbia,Polar,Yes,https://polar.sh/docs/merchant-of-record/supported-countries,2026-11-28
+Serbia,Dodo Payments,Yes,https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories,2026-11-28
+Serbia,Creem,Yes,https://docs.creem.io/merchant-of-record/supported-countries,2026-11-28
+N. Macedonia,AgentaOS,Yes,https://docs.agentaos.ai/mor/supported-countries,2026-11-28
+N. Macedonia,Stripe Managed Payments,Not listed,https://docs.stripe.com/payments/managed-payments/eligibility,2026-11-28
+N. Macedonia,Paddle,Yes,https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle,2026-11-28
+N. Macedonia,Polar,Yes,https://polar.sh/docs/merchant-of-record/supported-countries,2026-11-28
+N. Macedonia,Dodo Payments,Yes,https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories,2026-11-28
+N. Macedonia,Creem,Yes,https://docs.creem.io/merchant-of-record/supported-countries,2026-11-28
+Bosnia and Herzegovina,AgentaOS,"Yes, payout by Swift",https://docs.agentaos.ai/mor/supported-countries,2026-11-28
+Bosnia and Herzegovina,Stripe Managed Payments,Not listed,https://docs.stripe.com/payments/managed-payments/eligibility,2026-11-28
+Bosnia and Herzegovina,Paddle,Yes,https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle,2026-11-28
+Bosnia and Herzegovina,Polar,Yes,https://polar.sh/docs/merchant-of-record/supported-countries,2026-11-28
+Bosnia and Herzegovina,Dodo Payments,Yes,https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories,2026-11-28
+Bosnia and Herzegovina,Creem,Yes,https://docs.creem.io/merchant-of-record/supported-countries,2026-11-28
+Albania,AgentaOS,Yes,https://docs.agentaos.ai/mor/supported-countries,2026-11-28
+Albania,Stripe Managed Payments,Not listed,https://docs.stripe.com/payments/managed-payments/eligibility,2026-11-28
+Albania,Paddle,Yes,https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle,2026-11-28
+Albania,Polar,Yes,https://polar.sh/docs/merchant-of-record/supported-countries,2026-11-28
+Albania,Dodo Payments,Yes,https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories,2026-11-28
+Albania,Creem,Yes,https://docs.creem.io/merchant-of-record/supported-countries,2026-11-28
+Montenegro,AgentaOS,Yes,https://docs.agentaos.ai/mor/supported-countries,2026-11-28
+Montenegro,Stripe Managed Payments,Not listed,https://docs.stripe.com/payments/managed-payments/eligibility,2026-11-28
+Montenegro,Paddle,Yes,https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle,2026-11-28
+Montenegro,Polar,Not listed,https://polar.sh/docs/merchant-of-record/supported-countries,2026-11-28
+Montenegro,Dodo Payments,Yes,https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories,2026-11-28
+Montenegro,Creem,Yes,https://docs.creem.io/merchant-of-record/supported-countries,2026-11-28
+Kosovo,AgentaOS,"Yes, individuals only, payout by Swift",https://docs.agentaos.ai/mor/supported-countries,2026-11-28
+Kosovo,Stripe Managed Payments,Not listed,https://docs.stripe.com/payments/managed-payments/eligibility,2026-11-28
+Kosovo,Paddle,Yes,https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle,2026-11-28
+Kosovo,Polar,Not listed,https://polar.sh/docs/merchant-of-record/supported-countries,2026-11-28
+Kosovo,Dodo Payments,Not listed,https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories,2026-11-28
+Kosovo,Creem,Yes,https://docs.creem.io/merchant-of-record/supported-countries,2026-11-28
+Turkey,AgentaOS,"Yes, payout by Swift",https://docs.agentaos.ai/mor/supported-countries,2026-11-28
+Turkey,Stripe Managed Payments,Not listed,https://docs.stripe.com/payments/managed-payments/eligibility,2026-11-28
+Turkey,Paddle,Yes,https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle,2026-11-28
+Turkey,Polar,Yes,https://polar.sh/docs/merchant-of-record/supported-countries,2026-11-28
+Turkey,Dodo Payments,Yes,https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories,2026-11-28
+Turkey,Creem,Yes,https://docs.creem.io/merchant-of-record/supported-countries,2026-11-28
+Ukraine,AgentaOS,"Yes, payout by Swift; no payments from buyers in excluded regions",https://docs.agentaos.ai/mor/supported-countries,2026-11-28
+Ukraine,Stripe Managed Payments,Not listed,https://docs.stripe.com/payments/managed-payments/eligibility,2026-11-28
+Ukraine,Paddle,"Yes, except excluded regions",https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle,2026-11-28
+Ukraine,Polar,Not listed,https://polar.sh/docs/merchant-of-record/supported-countries,2026-11-28
+Ukraine,Dodo Payments,Existing accounts only,https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories,2026-11-28
+Ukraine,Creem,"Yes, except excluded regions; payout restrictions may apply",https://docs.creem.io/merchant-of-record/supported-countries,2026-11-28
+Moldova,AgentaOS,Yes,https://docs.agentaos.ai/mor/supported-countries,2026-11-28
+Moldova,Stripe Managed Payments,Not listed,https://docs.stripe.com/payments/managed-payments/eligibility,2026-11-28
+Moldova,Paddle,Yes,https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle,2026-11-28
+Moldova,Polar,Yes,https://polar.sh/docs/merchant-of-record/supported-countries,2026-11-28
+Moldova,Dodo Payments,Yes,https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories,2026-11-28
+Moldova,Creem,Yes,https://docs.creem.io/merchant-of-record/supported-countries,2026-11-28
+Georgia,AgentaOS,"Yes, payout by Swift",https://docs.agentaos.ai/mor/supported-countries,2026-11-28
+Georgia,Stripe Managed Payments,Not listed,https://docs.stripe.com/payments/managed-payments/eligibility,2026-11-28
+Georgia,Paddle,Yes,https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle,2026-11-28
+Georgia,Polar,Not listed,https://polar.sh/docs/merchant-of-record/supported-countries,2026-11-28
+Georgia,Dodo Payments,Yes,https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories,2026-11-28
+Georgia,Creem,Yes,https://docs.creem.io/merchant-of-record/supported-countries,2026-11-28
+Armenia,AgentaOS,"Yes, payout by Swift",https://docs.agentaos.ai/mor/supported-countries,2026-11-28
+Armenia,Stripe Managed Payments,Not listed,https://docs.stripe.com/payments/managed-payments/eligibility,2026-11-28
+Armenia,Paddle,Yes,https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle,2026-11-28
+Armenia,Polar,Yes,https://polar.sh/docs/merchant-of-record/supported-countries,2026-11-28
+Armenia,Dodo Payments,Yes,https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories,2026-11-28
+Armenia,Creem,Yes,https://docs.creem.io/merchant-of-record/supported-countries,2026-11-28
+Azerbaijan,AgentaOS,"Yes, payout by Swift",https://docs.agentaos.ai/mor/supported-countries,2026-11-28
+Azerbaijan,Stripe Managed Payments,Not listed,https://docs.stripe.com/payments/managed-payments/eligibility,2026-11-28
+Azerbaijan,Paddle,Yes,https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle,2026-11-28
+Azerbaijan,Polar,Yes,https://polar.sh/docs/merchant-of-record/supported-countries,2026-11-28
+Azerbaijan,Dodo Payments,Yes,https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories,2026-11-28
+Azerbaijan,Creem,Yes,https://docs.creem.io/merchant-of-record/supported-countries,2026-11-28
+India,AgentaOS,"Yes, payout by Swift",https://docs.agentaos.ai/mor/supported-countries,2026-11-28
+India,Stripe Managed Payments,Not listed,https://docs.stripe.com/payments/managed-payments/eligibility,2026-11-28
+India,Paddle,Yes,https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle,2026-11-28
+India,Polar,Yes,https://polar.sh/docs/merchant-of-record/supported-countries,2026-11-28
+India,Dodo Payments,Yes,https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories,2026-11-28
+India,Creem,Yes,https://docs.creem.io/merchant-of-record/supported-countries,2026-11-28
+Pakistan,AgentaOS,"Yes, USD only, payout by Swift",https://docs.agentaos.ai/mor/supported-countries,2026-11-28
+Pakistan,Stripe Managed Payments,Not listed,https://docs.stripe.com/payments/managed-payments/eligibility,2026-11-28
+Pakistan,Paddle,Yes,https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle,2026-11-28
+Pakistan,Polar,Yes,https://polar.sh/docs/merchant-of-record/supported-countries,2026-11-28
+Pakistan,Dodo Payments,Not listed,https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories,2026-11-28
+Pakistan,Creem,"Yes, payout restrictions may apply",https://docs.creem.io/merchant-of-record/supported-countries,2026-11-28
+Nigeria,AgentaOS,"Yes, USD only, payout by Swift",https://docs.agentaos.ai/mor/supported-countries,2026-11-28
+Nigeria,Stripe Managed Payments,Not listed,https://docs.stripe.com/payments/managed-payments/eligibility,2026-11-28
+Nigeria,Paddle,Yes,https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle,2026-11-28
+Nigeria,Polar,Yes,https://polar.sh/docs/merchant-of-record/supported-countries,2026-11-28
+Nigeria,Dodo Payments,Existing accounts only,https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories,2026-11-28
+Nigeria,Creem,Yes,https://docs.creem.io/merchant-of-record/supported-countries,2026-11-28

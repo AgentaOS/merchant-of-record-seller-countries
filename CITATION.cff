@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Which merchant of record accepts sellers in my country?"
+type: dataset
+authors:
+  - name: AgentaOS
+license: CC-BY-4.0
+date-released: 2026-11-28
+url: "https://agentaos.ai/lemon-squeezy-alternative"
+repository-code: "https://github.com/AgentaOS/merchant-of-record-seller-countries"
+keywords:
+  - merchant of record
+  - payments
+  - Lemon Squeezy alternatives
+  - Stripe Managed Payments
+  - payouts

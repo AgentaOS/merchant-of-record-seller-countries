@@ -5,7 +5,7 @@ type: dataset
 authors:
   - name: AgentaOS
 license: CC-BY-4.0
-date-released: 2026-11-28
+date-released: 2026-12-04
 url: "https://agentaos.ai/lemon-squeezy-alternative"
 repository-code: "https://github.com/AgentaOS/merchant-of-record-seller-countries"
 keywords:
